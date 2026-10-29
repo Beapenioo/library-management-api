@@ -1,0 +1,1 @@
+public record Member(int Id, string Name, string Username, string PasswordHash, Role Role);

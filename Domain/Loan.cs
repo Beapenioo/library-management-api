@@ -1,0 +1,1 @@
+public record Loan(int Id, int BookId, int MemberId, DateTime LoanDate, DateTime? ReturnDate);
